@@ -1,6 +1,6 @@
 package com.productstar.step1.block1;
 
-import com.productstar.step1.block1.WorkShop.Rectangle;
+import com.productstar.step1.block2.WorkShop.Rectangle;
 
 public class Test {
 
