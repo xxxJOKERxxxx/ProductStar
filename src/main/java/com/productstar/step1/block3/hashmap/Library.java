@@ -107,6 +107,7 @@ public class Library {
 
         library.showAvailableBooks();
         library.showBorrowHistory();
+
         library.showAuthors();
 
         System.out.println("Категория 'Роман' есть? " + library.containsCategory("Роман"));
